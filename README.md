@@ -43,7 +43,9 @@ cd YT-Downloader-by-Dr-Mkr
 ```
 
 ### Step 2️⃣ Run setup (one time only)
+```bash
 setup.bat
+```
 What this does:
 
 Creates a virtual environment
@@ -102,3 +104,4 @@ Please respect YouTube’s Terms of Service and copyright laws.
 MIT License
 
 © 2026 Dr. Mkr
+
